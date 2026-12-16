@@ -68,6 +68,7 @@ Monatlicher Workflow zur Berechnung von Umsatz, Brutto-Marge, Kosten und Netto-M
 - **Kommunikation**: Direkt, effizient, keine langen Erklärungen
 - **EP-Zuordnung**: Basis Preise hat Vorrang vor Zusatzprod. Beide prüfen.
 - **Mörker-Orders**: Last Name "Mörker" = Bulk-Transaktionspreise, EP manuell beim User erfragen
+- **Grossbestellungen ab CHF 10'000 Bestellwert** (Beat, 16.12.2026): bei jedem Monatsabschluss jede einzeln kurz auf einen individuellen EP prüfen, bevor die Marge gilt, auch wenn schon ein EP zugeordnet ist. Die Preisliste kennt nur den Normalpreis; Sonderpreise für grosse Mengen stehen nur in der Lieferanten-Mail und auf der Rechnung. Vorgehen: Postfach info@monuite.ch nach Mails des Lieferanten rund um das Bestelldatum durchsuchen (nach Absender, nicht nach Produktname), Rechnung oder Auftragsbestätigung mit denselben Mengen lesen, Fracht einrechnen, belegten EP als Sonder-EP der Bestellung setzen und den Beleg notieren. Anlass: Nov 2026, Bestellung #19937 (58'212 CHF Nitrylex), Liste 2.32 CHF, belegt 1.89 EUR; die Monatsmarge stand bei 22,9 % statt 30,8 %.
 - **Musterboxen/Brochuren**: VK = 0, EP = 0.01
 - **Neue Artikel ohne SKU**: Über Item Name in Zusatzprod-Tab matchen
 - **Formeln statt Hardcodes**: Marge, Umsatz, Marge2 immer als Excel-Formeln
